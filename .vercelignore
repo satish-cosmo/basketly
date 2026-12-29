@@ -1,0 +1,9 @@
+.env*
+*.sqlite*
+*.tsbuildinfo
+*.png
+tests/
+supabase/
+mobile.mjs
+*.md
+test-results/

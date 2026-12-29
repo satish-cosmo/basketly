@@ -1,0 +1,702 @@
+.wrap .tools {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.wrap .tools a {
+  padding: 17px 13px;
+  gap: 11px;
+}
+.wrap .tools a:nth-child(4) {
+  background: #e6f6e9;
+  border-color: #ccebd3;
+  color: var(--g);
+}
+.wrap .tools span {
+  width: 45px;
+  height: 48px;
+}
+.wrap .tools h3 {
+  font-size: 17px;
+}
+.wrap .tools p,
+.kLink {
+  font-size: 13px;
+}
+.wrap .tools a > svg {
+  display: none;
+}
+.kitchen {
+  --amber: #a25408;
+  --soft: #eaf7ee;
+}
+.kitchen h1 {
+  text-transform: none;
+  font-size: clamp(27px, 2.55vw, 36px);
+  margin: 0;
+}
+.kitchen > p {
+  font-size: 16px;
+  margin: 8px 0 28px;
+}
+.kLayout {
+  display: grid;
+  grid-template-columns: 29fr 71fr;
+  gap: clamp(16px, 2vw, 34px);
+  align-items: start;
+}
+.kPanel,
+.kResults,
+.kDetail > * {
+  min-width: 0;
+}
+.kPanel,
+.kWelcome {
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid var(--bd);
+  background: white;
+}
+.kPanel {
+  position: sticky;
+  top: 150px;
+  max-height: calc(100dvh - 168px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.kPanel h3,
+.kInfo h3 {
+  font-size: 18px;
+}
+.kPanel button,
+.kSave {
+  font-size: 13px;
+  color: var(--g);
+}
+.kSearch {
+  display: flex;
+  align-items: center;
+  background: #f5f7f5;
+  border: 1px solid var(--bd);
+  border-radius: 11px;
+  margin-top: 15px;
+  padding: 0 12px;
+}
+.kSearch input {
+  width: 100%;
+  background: transparent;
+  border: none;
+}
+.kSearch svg,
+.kActions svg,
+.kCategories svg {
+  width: 18px;
+}
+.kSearch:focus-within {
+  border-color: var(--g);
+}
+.kSearch input:focus {
+  outline: 0;
+}
+.kChips,
+.kActions,
+.kTabs,
+.kSort,
+.kBtns,
+.kMeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.kChips:not(:empty) {
+  margin: 12px 0;
+}
+.kChips > button,
+.kChips > span {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 25px;
+  color: #334739;
+  font-size: 13px;
+  border: 1px solid var(--bd);
+  min-height: 35px;
+  background: white;
+  padding: 7px 11px;
+  font-weight: 540;
+  gap: 4px;
+}
+.kChips > span {
+  padding: 0 6px;
+  max-width: 100%;
+}
+.kChips > span button {
+  padding: 7px 4px;
+  overflow-wrap: anywhere;
+}
+.kChips svg {
+  width: 14px;
+  height: 16px;
+}
+.kChips > button:hover,
+.kChips button:focus-visible {
+  border-color: var(--g);
+}
+.kChips > button[aria-pressed="true"],
+.kChips > span {
+  background: #dcf5e4;
+  color: #0b5935;
+  border-color: #bce2cb;
+}
+.kChips > span.past {
+  background: #ffe6de;
+}
+.kActions {
+  justify-content: space-between;
+  margin: 14px 0;
+  gap: 10px;
+}
+.kActions button {
+  min-height: 34px;
+}
+.kActions .secondary,
+.kActions .primary {
+  flex: 1;
+  min-height: 41px;
+  padding: 0 9px;
+}
+.kActions .primary {
+  color: white;
+}
+.kActions .kMobile {
+  display: none;
+}
+.kCategories details {
+  border-top: 1px solid var(--bd);
+}
+.kCategories summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  font-weight: 640;
+}
+.kCategories summary svg {
+  color: var(--g);
+}
+.kCategories summary small {
+  margin-left: auto;
+}
+.kCategories [open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.kCategories .kChips {
+  margin-top: 0;
+}
+.kWelcome {
+  background: #eef8ef;
+  border-color: #daebda;
+  margin-bottom: 25px;
+  padding: 18px 20px 10px;
+}
+.kWelcome p {
+  margin: 6px 0;
+}
+.kResults h2 {
+  margin: 0;
+  font-size: clamp(19px, 1.6vw, 25px);
+  text-transform: none;
+}
+.kSave {
+  white-space: nowrap;
+}
+.kTabs {
+  margin-top: 15px;
+  border-bottom: 1px solid var(--bd);
+  gap: 20px;
+}
+.kTabs button {
+  padding: 12px 0;
+  color: #5a675e;
+  border-bottom: 3px solid transparent;
+}
+.kTabs b {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 15px;
+  background: #eef2ef;
+}
+.kTabs [aria-pressed="true"] {
+  color: var(--g);
+  border-color: var(--g);
+}
+.kTabs [aria-pressed="true"] b {
+  background: #d8f2df;
+}
+.kSort {
+  margin: 15px 0 9px;
+}
+.kSort button,
+.kSort select {
+  border: 1px solid var(--bd);
+  border-radius: 10px;
+  font-size: 13px;
+  padding: 9px 12px;
+  background: white;
+  min-height: 40px;
+}
+.kSort select:last-child {
+  margin-left: auto;
+}
+.kGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 17px;
+}
+.kGrid .kCard {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 17px;
+}
+.kCard > a {
+  flex: none;
+  margin: 0;
+  display: block;
+}
+.kCard > a img {
+  display: block;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+}
+.kHeart {
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  background: white;
+  flex-shrink: 0;
+}
+.kCard .kHeart {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+.kInfo {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 11px;
+}
+.kMeta {
+  font-size: 12px;
+  gap: 5px;
+  color: #536259;
+}
+.kMeta span:first-child {
+  font-size: 11px;
+  font-weight: 650;
+  color: var(--g);
+  background: #eaf7ee;
+  padding: 4px 7px;
+  border-radius: 6px;
+}
+.kMeta span.meat {
+  color: #ac3920;
+  background: #ffede5;
+}
+.kMeta svg {
+  width: 14px;
+  height: 16px;
+}
+.kScore {
+  color: var(--amber);
+  font-size: 13px;
+}
+.kScore.full,
+.kMissing strong {
+  color: var(--g);
+}
+.kScore progress {
+  display: block;
+  height: 6px;
+  margin-top: 8px;
+  background: #edf1ed;
+  border: 0;
+  border-radius: 5px;
+  appearance: none;
+  overflow: hidden;
+  accent-color: currentColor;
+}
+.kScore progress::-webkit-progress-bar {
+  background: #edf1ed;
+}
+.kScore progress::-webkit-progress-value {
+  background: #eda737;
+}
+.kScore.full progress::-webkit-progress-value {
+  background: #22a565;
+}
+.kMissing {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #535f57;
+}
+.kMissing b {
+  color: #24362a;
+}
+.kInfo small {
+  font-size: 13px;
+  color: #334739;
+}
+.kBtns {
+  margin-top: auto;
+  padding-top: 3px;
+  align-items: stretch;
+}
+.kBtns .secondary,
+.kBtns .primary {
+  margin: 0;
+  flex: 1;
+  flex-direction: row;
+  font-size: 12px;
+  min-height: 39px;
+  padding: 7px 8px;
+  white-space: normal;
+  line-height: 1.3;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.kBtns .primary {
+  flex: 1.25;
+}
+.kDetail {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
+  max-width: 1080px;
+  margin: auto;
+  align-items: start;
+}
+.kDetail > img {
+  width: 100%;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.kDetail .kScore {
+  margin: 17px 0;
+}
+.kDetail .kBtns {
+  margin-top: 17px;
+}
+.kDetail .kBtns > * {
+  font-size: 15px !important;
+}
+.kDetail h1 {
+  margin-right: auto;
+}
+.kDetail .method {
+  display: grid;
+  gap: 12px;
+}
+.kDetail .method p {
+  margin: 0;
+  font-size: 16px;
+}
+.kLine {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--bd);
+  min-width: 0;
+}
+.kLine select {
+  width: 100%;
+  margin: 10px 0;
+}
+.kBack {
+  color: var(--g);
+  margin-bottom: 22px;
+}
+.kDrawer {
+  margin: 0 0 0 auto;
+  border: none;
+  padding: 0;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(460px, 100%);
+  max-width: 100%;
+  color: inherit;
+}
+.kDrawer::backdrop {
+  background: #09271970;
+}
+body:has(.kDrawer) {
+  overflow: hidden;
+}
+.kDrawer > div,
+.kForm {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+.kDrawer > div {
+  padding: 0 24px 25px;
+  min-height: 100%;
+}
+.kDrawer h2 {
+  margin: 0;
+}
+.kHead,
+.kSticky {
+  position: sticky;
+  background: white;
+  z-index: 1;
+  padding: 18px 0;
+  top: 0;
+}
+.kSticky {
+  top: auto;
+  bottom: 0;
+  margin-top: auto;
+}
+.kSticky button {
+  width: 100%;
+  margin-top: 12px;
+}
+.kDrawer > div > .kSticky.primary {
+  padding: 12px;
+}
+.kDrawer .kCategories details:first-child summary {
+  padding-top: 8px;
+}
+@media (max-width: 1190px) {
+  .kGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .kPanel {
+    padding: 14px;
+  }
+  .wrap .tools a {
+    align-content: center;
+  }
+  .wrap .tools span {
+    width: 34px;
+    height: 38px;
+  }
+  .wrap .tools span svg {
+    width: 23px;
+  }
+}
+@media (max-width: 980px) {
+  .kLayout {
+    grid-template-columns: 1fr;
+  }
+  .kPanel {
+    position: static;
+    max-height: none;
+  }
+  .kDesktop {
+    display: none;
+  }
+  .kActions .kMobile {
+    display: flex;
+  }
+  .wrap .tools {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .kDetail {
+    gap: 14px;
+  }
+}
+@media (max-width: 740px) {
+  .wrap .tools {
+    gap: 9px;
+  }
+  .wrap .tools a {
+    padding: 11px 7px;
+    gap: 5px;
+    flex-direction: row;
+  }
+  .wrap .tools h3 {
+    font-size: 13px;
+  }
+  .kLink {
+    font-size: 11px;
+  }
+  .kLayout,
+  .kDetail {
+    display: block;
+  }
+  .kPanel {
+    margin-bottom: 18px;
+  }
+  .kDetail > img {
+    margin-bottom: 18px;
+  }
+  .kTabs {
+    flex-wrap: nowrap;
+    gap: 8px;
+    align-items: stretch;
+  }
+  .kTabs button {
+    min-width: 0;
+    font-size: 12px;
+    flex: 1;
+    flex-direction: column;
+  }
+  .kSort {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  .kSort select:last-child {
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  .kitchen > p {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  .kWelcome {
+    padding: 14px;
+  }
+  .kChips > button {
+    min-height: 40px;
+  }
+  .kInfo {
+    padding: 12px;
+  }
+  .kDetail .line {
+    flex-wrap: wrap;
+  }
+  .kDrawer > div {
+    padding: 0 16px 22px;
+  }
+  .kPanel .kActions {
+    margin: 6px 0;
+  }
+  .kGrid {
+    gap: 12px;
+  }
+  .kInfo .kBtns > * {
+    min-height: 42px;
+  }
+  .kPanel .kActions button {
+    white-space: normal;
+  }
+}
+@media (max-width: 560px) {
+  .kGrid {
+    grid-template-columns: 1fr;
+  }
+  .kInfo {
+    padding: 16px;
+  }
+  .kInfo .kBtns > * {
+    font-size: 14px;
+  }
+  .kInfo .kBtns {
+    gap: 8px;
+  }
+  .kCard > a img {
+    aspect-ratio: 1.85;
+  }
+}
+.kDetail .orderNow,
+.kDrawer .orderNow,
+.kInfo .orderNow {
+  width: 100%;
+  margin: 10px 0;
+  white-space: normal;
+  line-height: 1.35;
+  padding: 9px;
+  font-size: 14px;
+}
+.kInfo .orderNow {
+  margin: 0;
+  min-height: 39px;
+}
+.kitchen .recipeColumns {
+  align-items: start;
+}
+.kitchen .recipeSteps {
+  order: -1;
+  display: grid;
+  gap: 14px;
+}
+.kitchen .recipeSteps p {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--bd);
+}
+.kitchen .recipeSteps p b {
+  color: var(--g);
+}
+.packChoice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--g);
+  font-size: 13px;
+}
+.recipeReview .row > div:first-of-type {
+  flex: 1;
+}
+.recipeReview .row > b {
+  flex: none;
+}
+.recipeReview h2 {
+  margin: 12px 0;
+}
+.recipeReview > a {
+  color: var(--g);
+}
+.results .quickRecipe {
+  margin: 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  min-width: 0;
+}
+.results .quickRecipe > a {
+  padding: 0;
+}
+.quickBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.results .quickBtns a,
+.quickBtns button {
+  min-height: 40px;
+  flex: 1 1 auto;
+  font-size: 13px;
+  padding: 8px;
+  justify-content: center;
+  white-space: normal;
+  text-align: center;
+}
+@media (max-width: 740px) {
+  .kitchen .recipeColumns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .recipeColumns .panel {
+    margin: 6px 0;
+  }
+  .recipeReview .row {
+    flex-wrap: wrap;
+  }
+  .recipeReview .row > div:first-of-type {
+    min-width: 76px;
+  }
+  .recipeReview .row img {
+    display: none;
+  }
+  .kitchen .recipeSteps p {
+    font-size: 15px;
+  }
+}
